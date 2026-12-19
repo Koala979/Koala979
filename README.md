@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hey all, I'm Koala979 🍕
 
-<!--
-**Koala979/Koala979** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend engineer who loves photography and manga
 
-Here are some ideas to get you started:
+**Daily drivers:** TypeScript & Next.js, Java & Kotlin, Julia, Java, HTML & CSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Quick intro
+
+- 🌱 Learning Bulgarian and Thai
+- 🗣️ Hindi & French speaker
+- 📍 Based in Jakarta Indonesia
+
+### On my radar
+
+- automation
+- Python
+
+### Off-screen
+
+- Loves hot sauce and calligraphy
+- Always up for a good book recommendation
+
+### Spoken languages
+
+- Learning Bulgarian & Japanese
+
+### Currently
+
+- 🔨 Building a tool that scratches my own itch
+- 📚 Learning PHP and Ruby
+- 🧪 Exploring distributed systems
